@@ -15,14 +15,12 @@
 
 ---
 
-> extracted from a production trading system. handles rate limits gracefully.
-
 ## 🛡️ Why this library?
 
 dexscreener's api is free and powerful, but:
 
 - **429s kill your app** if you don't handle them
-- **no python client exists** that handles rate limits properly
+- **rate-limit handling is easy to get wrong** when you write it by hand
 - **concurrent requests** for the same token waste your quota
 
 this library solves all three:
